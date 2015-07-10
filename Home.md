@@ -1,6 +1,6 @@
-## Welcome to Sang-Wook Lee's Analysis Framework (SAF) Project
+### Welcome to Sang-Wook Lee's Analysis Framework (SAF) Project
 
-### Objectives
+#### Objectives
 The objective of this analysis framework is to support:
  - Machine Learning
  - Pattern Recognition
@@ -11,8 +11,7 @@ The objective of this analysis framework is to support:
 SAF does integrate a lot of algorithms implemented using C#, Java, and C/C++ into a single framework.
 
 #### Documents
- - [TechnicalNotes]
- - "MeetingNotes"
+ - [Technical Notes](https://github.com/sangwook236/sangwook-analysis-framework/wiki/Technical%20Notes)
 
-### Deployments
- - "Distributions"
+#### Deployments
+ - [Distributions](https://github.com/sangwook236/sangwook-analysis-framework/wiki/Distributions)
