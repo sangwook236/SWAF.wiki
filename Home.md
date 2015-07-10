@@ -11,8 +11,8 @@ The objective of this analysis framework is to support:
 SAF does integrate a lot of algorithms implemented using C#, Java, and C/C++ into a single framework.
 
 ### Documents
- - [Technical Notes]
- - [Meeting Notes]
+ - "Technical Notes"
+ - "Meeting Notes"
 
 ### Deployments
- - [Distributions]
+ - "Distributions"
