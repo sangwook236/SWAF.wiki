@@ -1,5 +1,3 @@
-### Welcome to Sang-Wook Lee's Analysis Framework (SAF) Project
-
 #### Objectives
 The objective of this analysis framework is to support:
  - Machine Learning
