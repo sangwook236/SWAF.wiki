@@ -1,15 +1,5 @@
-#### Objectives
-The objective of this analysis framework is to support:
- - Machine Learning
- - Pattern Recognition
- - Artificial Intelligence
- - Statistical Inference
- - Data Analysis
+##### Documents
+- [Technical Notes](https://github.com/sangwook236/sangwook-analysis-framework/wiki/Technical-Notes)
 
-SAF does integrate a lot of algorithms implemented using C#, Java, and C/C++ into a single framework.
-
-#### Documents
- - [Technical Notes](https://github.com/sangwook236/sangwook-analysis-framework/wiki/Technical-Notes)
-
-#### Deployments
- - [Distributions](https://github.com/sangwook236/sangwook-analysis-framework/wiki/Distributions)
+##### Deployments
+- [Distributions](https://github.com/sangwook236/sangwook-analysis-framework/wiki/Distributions)
